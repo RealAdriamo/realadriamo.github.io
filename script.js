@@ -47,7 +47,7 @@
         <h1>${p.title}</h1>
         <p class="case-lede">${p.tagline}</p>
         <div class="tag-row case-tags">${p.stack.map(t => `<span>${t}</span>`).join('')}</div>
-        ${p.url ? `<div class="case-actions"><a class="button primary project-cta" href="${p.url}" target="_blank" rel="noreferrer">${p.urlLabel || 'Visit project'} <span>↗</span></a></div>` : ''}
+        ${p.url ? `<div class="case-actions"><a class="button primary project-cta" href="${p.url}" target="_blank" rel="noreferrer">${p.urlLabel || 'Visit project'} <span>↗</span></a>${p.sourceUrl ? `<a class="button ghost project-cta" href="${p.sourceUrl}" target="_blank" rel="noreferrer">View source on GitHub <span>↗</span></a>` : ''}</div>` : ''}
         <div class="case-stats">
           <div class="case-stat"><strong>${p.statA}</strong><span>PROJECT CHARACTER</span></div>
           <div class="case-stat"><strong>${p.statB}</strong><span>WHAT MAKES IT INTERESTING</span></div>
