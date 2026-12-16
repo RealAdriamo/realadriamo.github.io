@@ -53,6 +53,17 @@
           <div class="case-stat"><strong>${p.statB}</strong><span>WHAT MAKES IT INTERESTING</span></div>
         </div>
       </section>
+      ${p.image ? `
+      <section class="case-media reveal" aria-labelledby="project-image-title">
+        <div class="case-media-heading">
+          <span class="case-label">PROJECT SHOWCASE</span>
+          <h2 id="project-image-title">Distance from Washington, DC</h2>
+        </div>
+        <figure class="case-figure">
+          <img class="case-image" src="${p.image}" alt="${p.imageAlt || p.title}" width="1320" height="673" loading="lazy" decoding="async">
+          <figcaption>${p.imageCaption || ""}</figcaption>
+        </figure>
+      </section>` : ''}
       ${p.video ? `
       <section class="case-media reveal" aria-labelledby="project-showcase-title">
         <div class="case-media-heading">

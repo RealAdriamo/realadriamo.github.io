@@ -25,6 +25,9 @@ window.PROJECTS = [
   },
   {
     "id": "us-shortest-route",
+    "image": "us-shortest-route-distance-map.webp",
+    "imageAlt": "Nationwide road graph colored by shortest driving distance in miles from Washington, DC, with a purple-to-red distance legend.",
+    "imageCaption": "Shortest driving distances from Washington, DC across the contiguous United States.",
     "title": "US Shortest Route",
     "eyebrow": "ALGORITHMS · COURSE PROJECT",
     "year": "2026",
