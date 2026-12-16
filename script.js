@@ -53,17 +53,6 @@
           <div class="case-stat"><strong>${p.statB}</strong><span>WHAT MAKES IT INTERESTING</span></div>
         </div>
       </section>
-      ${p.image ? `
-      <section class="case-media reveal" aria-labelledby="project-image-title">
-        <div class="case-media-heading">
-          <span class="case-label">PROJECT SHOWCASE</span>
-          <h2 id="project-image-title">Distance from Washington, DC</h2>
-        </div>
-        <figure class="case-figure">
-          <img class="case-image" src="${p.image}" alt="${p.imageAlt || p.title}" width="1320" height="673" loading="lazy" decoding="async">
-          <figcaption>${p.imageCaption || ""}</figcaption>
-        </figure>
-      </section>` : ''}
       ${p.video ? `
       <section class="case-media reveal" aria-labelledby="project-showcase-title">
         <div class="case-media-heading">
@@ -81,7 +70,7 @@
       </section>
       <section class="case-grid reveal">
         <div class="case-label">02 · THE BUILD</div>
-        <div class="case-content"><h2>What I made</h2><p>${p.solution}</p><div class="case-list">${p.details.map(d => `<div>${d}</div>`).join('')}</div></div>
+        <div class="case-content"><h2>What I made</h2><p>${p.solution}</p><div class="case-list">${p.details.map(d => `<div>${d}</div>`).join('')}</div>${p.image ? `<figure class="case-figure"><a href="${p.image}" target="_blank" rel="noopener" aria-label="Open full-size project image"><img class="case-image" src="${p.image}" alt="${p.imageAlt || p.title}" width="1320" height="673" loading="lazy" decoding="async"></a></figure>` : ''}</div>
       </section>
       <section class="case-grid reveal">
         <div class="case-label">03 · THE TAKEAWAY</div>
