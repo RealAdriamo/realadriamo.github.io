@@ -255,28 +255,5 @@ window.PROJECTS = [
     stack: ["Python", "Google Cloud Translation", "APIs"],
     statA: "100+ languages",
     statB: "Translation experiment"
-  },
-  {
-    id: "chipotleroulette",
-    title: "Chipotle Roulette",
-    eyebrow: "PROCEDURAL GENERATOR",
-    year: "2025",
-    tone: "orange",
-    category: "fun",
-    tagline: "A menu-aware procedural generator built around real constraints.",
-    summary: "A Python generator that creates randomized Chipotle orders while still respecting the weird little constraints of the menu.",
-    why: "I built this as a playful exercise in procedural generation: randomize an order while still respecting the structure and constraints of the menu.",
-    solution: "The script randomizes entrée format, proteins, rice, beans, toppings, shells, sides, and ordering logic while accounting for menu-specific differences between burritos, bowls, tacos, quesadillas, and kids meals.",
-    details: [
-      "Menu-aware random generation",
-      "Different logic by entrée type",
-      "Ingredient ordering for readable output",
-      "Conditional shells, sides, and add-ons",
-      "Enough edge-case logic to make a joke project weirdly specific"
-    ],
-    lessons: "Even goofy generators get more interesting when the random output has rules. Constraints are what make procedural generation feel intentional instead of just noisy.",
-    stack: ["Python", "Randomization", "Procedural Logic"],
-    statA: "Rule-based generation",
-    statB: "Menu-aware logic"
   }
 ];
