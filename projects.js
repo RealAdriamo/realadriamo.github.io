@@ -239,7 +239,7 @@ window.PROJECTS = [
     eyebrow: "EXPERIMENT",
     year: "2025",
     tone: "blue",
-    category: "fun",
+    category: "work",
     tagline: "An API experiment in how meaning changes across repeated translation.",
     summary: "A Python experiment that repeatedly translates text through random languages before bringing it back to English.",
     why: "I wanted a small, visible experiment for exploring translation APIs, randomized processing, and the way meaning drifts across repeated transformations.",
