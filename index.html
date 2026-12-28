@@ -5,63 +5,46 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="description" content="Adriamo Han — software developer portfolio." />
   <title>Adriamo Han — Software Developer</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23fbe3ea'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%233c3033'%3EAH%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23143f35'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%23ffffff'%3EAH%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=blush-2" />
+  <link rel="stylesheet" href="styles.css?v=portfolio-3" />
 </head>
 <body>
-  <div class="cursor-glow" aria-hidden="true"></div>
   <header class="site-header shell">
-    <a class="brand" href="#top" aria-label="Adriamo Han home"><span>AH</span></a>
-    <nav aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <a class="brand" href="#top" aria-label="Adriamo Han home"><span class="brand-mark">AH</span><span>Adriamo Han</span></a>
+    <nav aria-label="Primary navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     <button class="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme"><span>◐</span></button>
   </header>
-
   <main id="top">
     <section class="hero shell">
-      <div class="eyebrow reveal">SOFTWARE DEVELOPER · BCIS + APPLIED MATHEMATICS</div>
       <div class="hero-grid">
         <div>
-          <h1 class="reveal">I build software that solves <em>real problems.</em></h1>
-          <p class="hero-copy reveal">I’m Adriamo Han, a software developer at Westminster University. I build practical applications, automation tools, and systems that turn everyday friction into thoughtful, working software.</p>
-          <div class="hero-actions reveal">
-            <a class="button primary" href="#work">See the work <span>↘</span></a>
-            <a class="button ghost" href="#about">About me</a>
+          <div class="eyebrow">SOFTWARE DEVELOPER</div>
+          <h1>Adriamo Han<span>.</span></h1>
+          <p class="hero-lede">Building software that solves real problems.</p>
+          <p class="hero-copy">I build practical applications, automation tools, and systems that turn everyday friction into thoughtful, working software.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">Explore my projects <span>↓</span></a>
+            <a class="button ghost" data-config-link="resume" href="resume.pdf" target="_blank" rel="noreferrer">Résumé <span>↗</span></a>
           </div>
         </div>
-        <div class="hero-orbit reveal" aria-hidden="true">
-          <div class="orbit-ring ring-one"></div>
-          <div class="orbit-ring ring-two"></div>
-          <div class="orbit-core">AH</div>
-          <div class="orbit-chip chip-a">ANDROID</div>
-          <div class="orbit-chip chip-b">PYTHON</div>
-          <div class="orbit-chip chip-c">REACT</div>
-          <div class="orbit-chip chip-d">APIs</div>
-        </div>
+        <aside class="hero-profile" aria-label="Education and areas of interest">
+          <p class="profile-label">Westminster University</p>
+          <h2>Business Computer Information Systems</h2>
+          <p>Minor in Applied Mathematics</p>
+          <div class="profile-divider"></div>
+          <div class="profile-detail"><span>Expected graduation</span><strong>2027</strong></div>
+          <div class="profile-detail"><span>Focus</span><strong>Software &amp; data</strong></div>
+        </aside>
       </div>
-      <div class="scroll-cue reveal">SCROLL TO EXPLORE <span>↓</span></div>
     </section>
-
-    <section class="manifesto shell reveal">
-      <p>My best projects usually start with <strong>“there should be a better way to do this.”</strong></p>
-      <p class="dim">Then I design, build, and iterate until there is one.</p>
-    </section>
-
     <section class="work shell" id="work">
-      <div class="section-heading reveal">
-        <div>
-          <span class="kicker">FLAGSHIP PROJECTS</span>
-          <h2>Selected projects.</h2>
-        </div>
-        <p>Independent products, automation tools, team engineering, and a few experiments built simply because the idea was worth exploring.</p>
+      <div class="section-heading">
+        <div><span class="kicker">PORTFOLIO</span><h2>Selected projects</h2></div>
+        <p>Three featured projects spanning mobile development, algorithms, and data science.</p>
       </div>
-
       <article class="featured-card reveal">
         <a href="project.html?id=morningafter" class="featured-link" aria-label="View MorningAfter case study">
           <div class="featured-copy">
@@ -88,42 +71,22 @@
       </article>
 
       <div class="flagship-grid" id="flagship-grid"></div>
-      <div class="fun-heading reveal"><span class="kicker">MORE WORK</span><h2>Other projects.</h2></div>
+      <div class="other-heading"><h2>Other projects</h2></div>
       <div class="project-grid" id="project-grid"></div>
 
-      <div class="fun-heading reveal">
-        <span class="kicker">EXPERIMENTS & SIDE PROJECTS</span>
-        <h2>Not every useful idea needs to be serious.</h2>
-      </div>
-      <div class="fun-grid" id="fun-grid"></div>
-    </section>
 
+    </section>
     <section class="about shell" id="about">
       <div class="about-grid">
-        <div class="reveal">
-          <span class="kicker">ABOUT</span>
-          <h2>I like building software that is useful, intentional, and finished.</h2>
-        </div>
-        <div class="about-copy reveal">
+        <div><span class="kicker">ABOUT</span><h2>Curiosity, practicality, and a bias toward building.</h2></div>
+        <div class="about-copy">
           <p>I’m studying Business Computer Information Systems with a minor in Applied Mathematics at Westminster University. I’m most interested in software engineering, product-minded development, automation, and systems where the details matter.</p>
-          <p>I’ve built Android apps, desktop tools, automation pipelines, web applications, games, and smaller experiments. Across them, I care about practical problem-solving, clear user experiences, and the engineering details that turn an idea into something dependable.</p>
-          <div class="stat-row">
-            <div><strong>2027</strong><span>Expected graduation</span></div>
-            <div><strong>9</strong><span>Projects</span></div>
-          </div>
+          <p>I’ve built Android apps, desktop tools, automation pipelines, web applications, games, and smaller experiments. Across them, I care about practical problem-solving, clear user experiences, and the engineering details that make an idea dependable.</p>
+          <div class="stat-row"><div><strong>2027</strong><span>Expected graduation</span></div><div><strong>9</strong><span>Portfolio projects</span></div></div>
         </div>
       </div>
+      <div class="skills"><h3>Tools &amp; technologies</h3><div class="skill-list"><span>Python</span><span>Kotlin</span><span>Java</span><span>JavaScript</span><span>SQL</span><span>React</span><span>Django</span><span>Android</span><span>REST APIs</span><span>Git</span></div></div>
     </section>
-
-    <section class="skills shell reveal">
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>PYTHON</span><span>KOTLIN</span><span>JAVA</span><span>JAVASCRIPT</span><span>SQL</span><span>REACT</span><span>DJANGO</span><span>ANDROID</span><span>REST APIs</span><span>GIT</span>
-          <span>PYTHON</span><span>KOTLIN</span><span>JAVA</span><span>JAVASCRIPT</span><span>SQL</span><span>REACT</span><span>DJANGO</span><span>ANDROID</span><span>REST APIs</span><span>GIT</span>
-        </div>
-      </div>
-    </section>
-
     <section class="contact shell" id="contact">
       <div class="contact-card reveal">
         <span class="kicker">LET’S BUILD SOMETHING</span>
@@ -143,8 +106,8 @@
     <span>© <span id="year"></span> Adriamo Han</span>
   </footer>
 
-  <script src="projects.js"></script>
+  <script src="projects.js?v=portfolio-3"></script>
   <script src="site-config.js"></script>
-  <script src="script.js"></script>
+  <script src="script.js?v=portfolio-3"></script>
 </body>
 </html>
