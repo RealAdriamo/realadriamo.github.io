@@ -111,7 +111,7 @@
 
   function initTheme() {
     const saved = localStorage.getItem('portfolio-theme');
-    if (saved) document.documentElement.dataset.theme = saved;
+    document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
     document.querySelectorAll('.theme-toggle').forEach(btn => btn.addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
       document.documentElement.dataset.theme = next;
