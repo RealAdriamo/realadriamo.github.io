@@ -79,3 +79,103 @@ footer{border-top:1px solid var(--line);min-height:120px;display:flex;align-item
 .case-figure{margin:24px 0 0;max-width:520px}.case-figure a{display:block}.case-image{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;transition:opacity .2s ease}.case-figure a:hover .case-image{opacity:.9}
 
 .flagship-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}.flagship-tile{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.flagship-visual{display:grid;place-items:center;background:#f3f7fa;aspect-ratio:2/1;border-bottom:1px solid var(--line);overflow:hidden}.flagship-visual img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .25s ease}.flagship-visual:hover img{transform:scale(1.025)}.flagship-body{display:flex;flex-direction:column;flex:1;padding:32px}.flagship-body h3{font-size:clamp(30px,3.5vw,45px);letter-spacing:-.045em;line-height:1.05;margin:18px 0 10px}.flagship-body p{color:var(--muted);margin:0 0 16px}.flagship-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;width:100%}.flagship-stats>span{padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);flex:1;min-width:0}.flagship-stats strong{display:block;font-size:clamp(16px,2vw,23px);letter-spacing:-.035em;overflow-wrap:anywhere}.flagship-stats small{display:block;font:400 10px DM Mono,monospace;color:var(--muted);margin-top:6px}.flagship-actions{display:flex;flex-wrap:wrap;gap:8px;padding-top:28px;margin-top:auto}.flagship-actions .button{padding:10px 14px;font-size:12px}.case-actions{display:flex;flex-wrap:wrap;gap:10px}.featured-copy h3{margin-top:65px}.featured-copy .text-link{padding-top:24px}@media(max-width:900px){.flagship-grid{grid-template-columns:1fr}}@media(max-width:620px){.flagship-body{padding:24px}.featured-copy h3{margin-top:45px}.flagship-visual{aspect-ratio:1.8}}
+
+/* Warm editorial palette — shared by the portfolio and project case studies. */
+:root {
+  color-scheme: light;
+  --bg:#faf5f0;
+  --surface:#fffdfb;
+  --surface-2:#f5e9e6;
+  --text:#342824;
+  --muted:#6e5955;
+  --line:#e4d5cf;
+  --accent:#a14d64;
+  --pink:#edc6ce;
+  --accent-ink:#492d35;
+  --contact-bg:#f0d1d5;
+  --contact-ink:#462d35;
+  --contact-muted:#65454c;
+  --red:#bf6873;
+  --blue:#78939a;
+  --yellow:#c3a16d;
+  --green:#83977a;
+  --purple:#a28ba5;
+  --orange:#c58a6b;
+  --shadow:0 18px 60px rgba(86,53,44,.08);
+  --radius:24px;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg:#261f21;
+  --surface:#302729;
+  --surface-2:#3b2e32;
+  --text:#fff3ed;
+  --muted:#c5ada7;
+  --line:#513e40;
+  --accent:#efb4c3;
+  --pink:#e6b0bf;
+  --accent-ink:#492d35;
+  --contact-bg:#edc2cb;
+  --contact-ink:#462d35;
+  --contact-muted:#65454c;
+  --red:#d68d96;
+  --blue:#95aeb0;
+  --yellow:#d1b27e;
+  --green:#a0ad91;
+  --purple:#bca1bc;
+  --orange:#d5a28c;
+  --shadow:0 18px 60px rgba(15,9,10,.2);
+}
+[data-theme="light"] {
+  color-scheme:light;
+  --bg:#faf5f0;
+  --surface:#fffdfb;
+  --surface-2:#f5e9e6;
+  --text:#342824;
+  --muted:#6e5955;
+  --line:#e4d5cf;
+  --accent:#a14d64;
+  --shadow:0 18px 60px rgba(86,53,44,.08);
+}
+body {background:var(--bg);color:var(--text)}
+.cursor-glow {display:none}
+.brand {font:600 17px/1 Georgia,serif;letter-spacing:-.03em;background:var(--pink);color:var(--accent-ink);border-color:transparent}
+.eyebrow,.kicker,.project-meta,.card-top,.case-label,.backlink,.scroll-cue {
+  font-family:Manrope,system-ui,sans-serif;font-weight:700;letter-spacing:.085em
+}
+h1,.section-heading h2,.fun-heading h2,.about h2,.contact-card h2,.manifesto,.case-content h2,.case-media-heading h2 {
+  font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.045em
+}
+h1 {font-size:clamp(54px,6.5vw,89px);line-height:1.02}
+h1 em {font-style:italic}
+.manifesto {line-height:1.13}
+.manifesto strong {font-weight:400;font-style:italic;color:var(--accent)}
+.section-heading h2,.fun-heading h2,.about h2,.contact-card h2 {line-height:1.08}
+.button {transition:background .2s ease,transform .2s ease,border-color .2s ease}
+.button.primary {background:var(--pink);border-color:var(--pink);color:var(--accent-ink)}
+.button.primary:hover {background:var(--surface-2);border-color:var(--accent)}
+.button.ghost:hover,.theme-toggle:hover {border-color:var(--accent)}
+.hero-orbit {
+  isolation:isolate;
+  background:radial-gradient(ellipse at 48% 45%,var(--surface-2),transparent 72%);
+}
+.orbit-ring {border:1px solid var(--line)}
+.ring-one {border-radius:46% 54% 58% 42% / 53% 43% 57% 47%;background:var(--surface-2);transform:rotate(-20deg);z-index:-1}
+.ring-two {border-style:solid;border-radius:48% 52% 44% 56% / 52% 45% 55% 48%;transform:rotate(22deg);animation:none;z-index:-2}
+.orbit-core {background:var(--pink);color:var(--accent-ink);font-family:Georgia,serif;font-weight:400;border-radius:50%;transform:none;box-shadow:var(--shadow)}
+.orbit-chip {font-family:Manrope,system-ui,sans-serif;font-weight:700;letter-spacing:.04em;box-shadow:0 8px 24px rgba(86,53,44,.07)}
+.tag-row span {font:600 11px Manrope,system-ui,sans-serif;background:var(--surface-2);border-color:transparent}
+.stat-row span,.flagship-stats small,.case-stat span,footer,.marquee-track {font-family:Manrope,system-ui,sans-serif}
+.phone-stage {background:radial-gradient(ellipse at 65% 22%,#efd3d8,transparent 65%),linear-gradient(135deg,#e1c2b5,#c4a3a8)}
+[data-theme="dark"] .phone-stage {background:radial-gradient(ellipse at 65% 22%,#79515c,transparent 65%),linear-gradient(135deg,#4e3b3b,#302729)}
+.project-card,.fun-card {border-radius:var(--radius);box-shadow:0 6px 24px rgba(86,53,44,.035)}
+.project-card:hover,.fun-card:hover {border-color:var(--accent)}
+.card-accent {opacity:.19;border-radius:46% 54% 60% 40%;transform:rotate(16deg)}
+.flagship-visual {background:#f7efeb}
+.contact-card {background:var(--contact-bg);color:var(--contact-ink);border-radius:var(--radius)}
+.contact-card .kicker,.contact-card p {color:var(--contact-muted)}
+.contact-card .button.primary {background:var(--contact-ink);color:#fff5ef;border-color:var(--contact-ink)}
+.contact-card .button.ghost {background:transparent;color:var(--contact-ink);border-color:#a68589}
+.contact-card .button:hover {opacity:.85}
+a:focus-visible,button:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:620px) {h1{font-size:clamp(46px,10vw,56px)}}
