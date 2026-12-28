@@ -1,11 +1,11 @@
 :root {
   color-scheme:dark;
-  --bg:#0f1218;
-  --surface:#181d26;
-  --surface-2:#222a35;
-  --text:#f6f8fc;
-  --muted:#b3c0d0;
-  --line:#364353;
+  --bg:#111214;
+  --surface:#1d1f23;
+  --surface-2:#272a2f;
+  --text:#f7f8fa;
+  --muted:#b8bdc5;
+  --line:#363a40;
   --accent:#a7d5ff;
   --accent-panel:#c0e1ff;
   --accent-ink:#162e49;
@@ -21,12 +21,12 @@
 }
 [data-theme="light"] {
   color-scheme:light;
-  --bg:#f4f7fb;
+  --bg:#f5f6f7;
   --surface:#ffffff;
-  --surface-2:#e8eff7;
+  --surface-2:#eceef1;
   --text:#142239;
   --muted:#4e6076;
-  --line:#d1ddeb;
+  --line:#d8dce2;
   --accent:#245b99;
   --accent-panel:#d3e9ff;
   --accent-ink:#162e49;
@@ -75,7 +75,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .featured-link{display:grid;grid-template-columns:1fr 1fr;min-height:560px}.featured-copy{padding:58px;display:flex;flex-direction:column;align-items:flex-start}.featured-copy h3{font-size:72px;letter-spacing:-.055em;line-height:.95;margin:110px 0 18px}.project-deck{font-size:18px;max-width:560px;color:var(--muted)}
 .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag-row span{font:500 11px DM Mono,monospace;border:1px solid var(--line);padding:8px 10px;border-radius:999px;color:var(--muted)}
 .text-link{margin-top:auto;padding-top:35px;font-weight:700}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px}.red{background:var(--red)}.blue{background:var(--blue)}.yellow{background:var(--yellow)}.green{background:var(--green)}.purple{background:var(--purple)}.orange{background:var(--orange)}
-.phone-stage{position:relative;min-height:560px;background:radial-gradient(circle at 70% 20%,rgba(130,186,255,.25),transparent 47%),linear-gradient(135deg,#263b55,#141b26);overflow:hidden}.phone{position:absolute;width:260px;height:520px;padding:10px;border-radius:42px;background:#08090a;border:1px solid #343943;box-shadow:0 30px 60px rgba(0,0,0,.45)}.phone-screen{height:100%;border-radius:34px;overflow:hidden}.phone-screenshot{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}.phone-back{right:16%;top:70px;transform:rotate(12deg);opacity:.7}.phone-front{left:16%;top:28px;transform:rotate(-8deg)}
+.phone-stage{position:relative;min-height:560px;background:radial-gradient(circle at 70% 20%,rgba(130,186,255,.12),transparent 47%),linear-gradient(135deg,#292e36,#14161a);overflow:hidden}.phone{position:absolute;width:260px;height:520px;padding:10px;border-radius:42px;background:#08090a;border:1px solid #343943;box-shadow:0 30px 60px rgba(0,0,0,.45)}.phone-screen{height:100%;border-radius:34px;overflow:hidden}.phone-screenshot{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}.phone-back{right:16%;top:70px;transform:rotate(12deg);opacity:.7}.phone-front{left:16%;top:28px;transform:rotate(-8deg)}
 .gradient-screen{background:linear-gradient(155deg,#1c202a,#471d26 65%,#191b20);padding:28px}.mini-pill{display:inline-block;border:1px solid rgba(255,255,255,.2);padding:7px 9px;border-radius:999px;font:500 10px DM Mono}.mini-clock{font-size:62px;font-weight:800;margin-top:130px}.mini-label{color:#c7ccd6}.app-screen{background:#f4f1e8;color:#1a1c20;padding:18px}.statusbar{display:flex;justify-content:space-between;font-size:10px}.app-title{font-size:22px;font-weight:800;margin-top:28px}.lock-panel{margin-top:30px;background:#1b1d20;color:white;border-radius:22px;padding:22px;display:grid;gap:5px}.lock-panel small{color:#aab0ba}.lock-icon{font-size:28px}.color-bars{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:22px 0}.color-bars i{height:7px;border-radius:99px}.color-bars i:nth-child(1){background:var(--red)}.color-bars i:nth-child(2){background:var(--blue)}.color-bars i:nth-child(3){background:var(--green)}.color-bars i:nth-child(4){background:var(--yellow)}.fake-row{height:52px;background:#e5e0d7;border-radius:14px;margin:10px 0}.fake-row.short{width:70%}
 .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}.project-card,.fun-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px;min-height:340px;overflow:hidden;transition:.25s ease}.project-card:hover,.fun-card:hover{transform:translateY(-2px);border-color:var(--accent)}.project-card h3,.fun-card h3{font-size:38px;letter-spacing:-.04em;margin:100px 0 12px}.project-card p,.fun-card p{color:var(--muted);max-width:510px}.card-top{display:flex;justify-content:space-between;font:500 11px DM Mono,monospace;color:var(--muted)}.card-arrow{font-size:22px}.card-accent{position:absolute;right:-60px;top:30px;width:170px;height:170px;border-radius:50%;filter:blur(0);opacity:.22}.tone-blue{background:var(--blue)}.tone-yellow{background:var(--yellow)}.tone-green{background:var(--green)}.tone-purple{background:var(--purple)}.tone-orange{background:var(--orange)}.tone-red{background:var(--red)}
 .fun-heading{margin:110px 0 34px;max-width:880px}.fun-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.fun-card{min-height:300px}.fun-card h3{margin-top:70px}
@@ -97,9 +97,20 @@ footer{border-top:1px solid var(--line);min-height:120px;display:flex;align-item
 /* Preserve the original motion/layout and use a softer label typeface. */
 .eyebrow,.kicker,.project-meta,.card-top,.tag-row span,.orbit-chip,.scroll-cue,.case-label,.backlink,.stat-row span,.flagship-stats small,.case-stat span,.marquee-track,footer {font-family:Manrope,system-ui,sans-serif}
 .eyebrow,.kicker,.project-meta {font-weight:700;letter-spacing:.10em}
-[data-theme="light"] .phone-stage {background:radial-gradient(circle at 70% 20%,#dcebff,transparent 55%),linear-gradient(135deg,#d7e5f5,#bdcfe7)}
+[data-theme="light"] .phone-stage {background:radial-gradient(circle at 70% 20%,#e7eff8,transparent 55%),linear-gradient(135deg,#e5e8eb,#cfd4da)}
 a:focus-visible,button:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
 
 /* The personal portrait occupies the original orbit core; all orbit animations remain. */
 .orbit-core{width:188px;height:188px;overflow:hidden;border:2px solid var(--accent-panel);background:var(--surface);box-shadow:var(--shadow)}
 .orbit-core img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+
+/* Consistent neutral project cards with a single blue accent. */
+.card-accent {background:var(--blue);opacity:.09}
+.project-meta .dot {background:var(--blue)}
+.card-arrow,.text-link {color:var(--accent)}
+.flagship-visual {background:#f2f3f5}
+.contact-card {background:var(--surface);color:var(--text);border:1px solid var(--line)}
+.contact-card .kicker {color:var(--accent)}
+.contact-card p {color:var(--muted)}
+.contact-card .button.primary {background:var(--accent-panel);color:var(--accent-ink);border-color:var(--accent-panel)}
+.contact-card .button.ghost {background:var(--surface-2);color:var(--text);border-color:var(--line)}
